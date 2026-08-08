@@ -58,7 +58,6 @@ $$
 - Input validation
 - Accepts different capitalization for `Call` and `Put`
 - Displays formatted pricing results
-- Command-line interface
 
 ## Example
 
